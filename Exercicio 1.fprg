@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Exercicio 1"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 09:24:20 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODQ4OzIwMjYtMDQtMTM7IjA4OjE1OjAyICI7MjQxNA=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODQ4OzIwMjYtMDQtMTM7IjA5OjI0OjIwICI7MzsyNTI1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numero" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite um n&#250;mero inteiro&quot;" newline="True"/>
+            <input variable="Numero"/>
+            <if expression="Numero % 2 = 0">
+                <then>
+                    <output expression="&quot;O n&#250;mero &#233; par.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;O n&#250;mero &#233; &#237;mpar.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
